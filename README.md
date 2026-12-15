@@ -346,7 +346,10 @@ This is not a list of free programming books. This is a curated list of open sou
 * [Peco REAMDE][repo-peco] (MIT) - Documenatation for Peco(Simplistic interactive filtering tool)
 * [Learn X in Y minutes][repo-xyminutes] ([Site][site-xyminutes], cc-sa) - Take a whirlwind tour of your next favorite language. Community-driven!
 * [RxMarbles][repo-rxmarbles] ([Site][site-rxmarbles], BSD) - Interactive diagrams of Rx Observables
+* [Health Vietnam][repo-health-vietnam] ([Site][site-health-vietnam], CC-BY-4.0) - Open 15-language evidence-based health reference directory (2,235+ Markdown guides across 28 specialties), 5 Agent Skills, and 41 clinical calculators.
 
+[site-health-vietnam]: https://healthvietnam.com/en
+[repo-health-vietnam]: https://github.com/healthvietnam/healthvietnam.com
 [site-rxmarbles]: http://rxmarbles.com/
 [repo-rxmarbles]: https://github.com/staltz/rxmarbles
 [repo-npr-bp]: https://github.com/nprapps/bestpractices
