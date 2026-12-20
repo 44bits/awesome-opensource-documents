@@ -346,9 +346,11 @@ This is not a list of free programming books. This is a curated list of open sou
 * [Peco REAMDE][repo-peco] (MIT) - Documenatation for Peco(Simplistic interactive filtering tool)
 * [Learn X in Y minutes][repo-xyminutes] ([Site][site-xyminutes], cc-sa) - Take a whirlwind tour of your next favorite language. Community-driven!
 * [RxMarbles][repo-rxmarbles] ([Site][site-rxmarbles], BSD) - Interactive diagrams of Rx Observables
+* [Caffeine Half-Life & Sleep Cutoff Open Data][repo-caffeine-half-life-sleep-data] (cc-by-4.0) - Verified EFSA caffeine half-life decay matrix, bedtime cutoff schedule, 31-drink MAFF/MEXT/USDA/CSPI dataset (CSV/JSON), Python 3 CLI, and printable US Letter PDF wall chart.
 
 [site-rxmarbles]: http://rxmarbles.com/
 [repo-rxmarbles]: https://github.com/staltz/rxmarbles
+[repo-caffeine-half-life-sleep-data]: https://github.com/carrabre/caffeine-half-life-and-sleep-data
 [repo-npr-bp]: https://github.com/nprapps/bestpractices
 [site-xyminutes]: https://learnxinyminutes.com/
 [repo-xyminutes]: https://github.com/adambard/learnxinyminutes-docs
