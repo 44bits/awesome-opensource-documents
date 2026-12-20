@@ -798,6 +798,7 @@ This is not a list of free programming books. This is a curated list of open sou
 * [OmegaT][repo-omegat] ([Site][site-omegat], GPL) - Documentation for OmegaT
 * [Sphinx documentation][repo-sphinx-doc] ([Site][site-sphinx-doc], BSD) - Documentation for Sphinx
 * [Ansible Documentation][repo-ansible-document] ([Site][site-ansible-document], GPL) - Documentation for Ansible
+* [Taskade Docs][repo-taskade-docs] ([Site][site-taskade-docs], cc-by) - Documentation for Taskade: projects, AI agents, automations, and the REST API
 
 [repo-vagrant]: https://github.com/mitchellh/vagrant/tree/master/website/docs
 [site-vagrant]: https://docs.vagrantup.com/v2/
@@ -814,6 +815,8 @@ This is not a list of free programming books. This is a curated list of open sou
 [site-ansible-document]: http://docs.ansible.com/
 [repo-sphinx-doc]: https://github.com/sphinx-doc/sphinx/tree/master/doc
 [site-sphinx-doc]: http://www.sphinx-doc.org/en/stable/contents.html
+[repo-taskade-docs]: https://github.com/taskade/docs
+[site-taskade-docs]: https://docs.taskade.com
 
 <a name='other_languages'></a>
 ## Other Languages
